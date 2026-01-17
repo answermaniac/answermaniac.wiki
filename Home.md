@@ -1,4 +1,4 @@
-# answermaniac
+# AnswerManiac. ai
 
 
 
