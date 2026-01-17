@@ -6,4 +6,4 @@ AnswerManiac.ai is at the forefront of a transformative shift in digital visibil
 
 [how to rank in answer engines](https://answermaniac.ai)
 
-https://c0.piktochart.com/v2/uploads/e45916c8-c95d-484e-9123-42e98bd4479e/9e29c73d99bd452b8da4e3280151ba168c24b071_high.jpg
+<img width="303" height="1080" alt="image" src="https://github.com/user-attachments/assets/1fa9c197-4df3-436c-90c6-707f8251ae72" />
